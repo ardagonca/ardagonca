@@ -47,9 +47,9 @@ Click any project to open its repository.
 <!-- activity:start -->
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
-| [ardagonca.github.io](https://github.com/ardagonca/ardagonca.github.io) |  | HTML | yesterday |
-| [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Büyük veri tabanlı AIOps: Kafka + HDFS + Spark ile log anomali tespiti (DeepLog) ve otonom iyileştirme. TÜBİTAK 2209-A. | Python | 3 days ago |
-| [smart-greenhouse-infra](https://github.com/ardagonca/smart-greenhouse-infra) | Greenhouse monitoring and disease-risk forecasting: MQTT sensor ingest, FastAPI, PyTorch and scikit-learn models, React + Electron dashboard. | JavaScript | 8 days ago |
+| [ardagonca.github.io](https://github.com/ardagonca/ardagonca.github.io) |  | HTML | 2 days ago |
+| [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Büyük veri tabanlı AIOps: Kafka + HDFS + Spark ile log anomali tespiti (DeepLog) ve otonom iyileştirme. TÜBİTAK 2209-A. | Python | 4 days ago |
+| [smart-greenhouse-infra](https://github.com/ardagonca/smart-greenhouse-infra) | Greenhouse monitoring and disease-risk forecasting: MQTT sensor ingest, FastAPI, PyTorch and scikit-learn models, React + Electron dashboard. | JavaScript | 9 days ago |
 | [expense-tracker](https://github.com/ardagonca/expense-tracker) | Expense tracker in JavaFX and PostgreSQL with categories, live currency conversion and CSV export. | Java | 2 mo ago |
 | [restoran-stok-takip](https://github.com/ardagonca/restoran-stok-takip) | Restaurant stock and recipe tracker on Google Kubernetes Engine: React, FastAPI, HPA autoscaling, persistent storage and CI/CD. | JavaScript | 6 mo ago |
 <!-- activity:end -->
