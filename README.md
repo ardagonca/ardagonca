@@ -47,10 +47,10 @@ Click any project to open its repository.
 <!-- activity:start -->
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
-| [retinal-vessel-segmentation](https://github.com/ardagonca/retinal-vessel-segmentation) | Retinal vessel segmentation on DRIVE with classical image processing (CLAHE, Otsu, Frangi) | Python | today |
-| [ardagonca.github.io](https://github.com/ardagonca/ardagonca.github.io) |  | HTML | 3 days ago |
-| [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Büyük veri tabanlı AIOps: Kafka + HDFS + Spark ile log anomali tespiti (DeepLog) ve otonom iyileştirme. TÜBİTAK 2209-A. | Python | 4 days ago |
-| [smart-greenhouse-infra](https://github.com/ardagonca/smart-greenhouse-infra) | Greenhouse monitoring and disease-risk forecasting: MQTT sensor ingest, FastAPI, PyTorch and scikit-learn models, React + Electron dashboard. | JavaScript | 9 days ago |
+| [retinal-vessel-segmentation](https://github.com/ardagonca/retinal-vessel-segmentation) | Retinal vessel segmentation on DRIVE with classical image processing (CLAHE, Otsu, Frangi) | Python | yesterday |
+| [ardagonca.github.io](https://github.com/ardagonca/ardagonca.github.io) |  | HTML | 4 days ago |
+| [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Büyük veri tabanlı AIOps: Kafka + HDFS + Spark ile log anomali tespiti (DeepLog) ve otonom iyileştirme. TÜBİTAK 2209-A. | Python | 5 days ago |
+| [smart-greenhouse-infra](https://github.com/ardagonca/smart-greenhouse-infra) | Greenhouse monitoring and disease-risk forecasting: MQTT sensor ingest, FastAPI, PyTorch and scikit-learn models, React + Electron dashboard. | JavaScript | 10 days ago |
 | [expense-tracker](https://github.com/ardagonca/expense-tracker) | Expense tracker in JavaFX and PostgreSQL with categories, live currency conversion and CSV export. | Java | 2 mo ago |
 <!-- activity:end -->
 
