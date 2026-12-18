@@ -2,14 +2,34 @@
 
 Computer engineering student at Bartın University. Most of what I build takes data in at one end and gives something useful back at the other: streaming pipelines, monitoring for distributed systems, models that read sensor data. Now and then I do some embedded stuff too.
 
+## Skills
+
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=python,java,ts,js,c,php&perline=10" alt="python, java, ts, js, c, php" />
+
+**Backend and web**<br>
+<img src="https://skillicons.dev/icons?i=fastapi,spring,react,electron&perline=10" alt="fastapi, spring, react, electron" />
+
+**Data and ML**<br>
+<img src="https://skillicons.dev/icons?i=kafka,pytorch,sklearn&perline=10" alt="kafka, pytorch, sklearn" /><br>
+Spark, HDFS, pandas, NumPy
+
+**Databases**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase&perline=10" alt="postgres, mysql, firebase" />
+
+**Infrastructure and tools**<br>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,ansible,linux,git,githubactions&perline=10" alt="docker, kubernetes, aws, gcp, ansible, linux, git, githubactions" />
+
 ## Main projects
 
-- [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops): log anomaly detection with Kafka, Spark Streaming, HDFS and a DeepLog model, plus automatic recovery. Runs on AWS. TÜBİTAK 2209-A project.
-- [smart-greenhouse-infra](https://github.com/ardagonca/smart-greenhouse-infra): greenhouse monitoring and disease risk forecasting. Sensors send data over MQTT to a FastAPI backend, PyTorch and scikit-learn models do the forecasting, React dashboard on top.
-- [restoran-stok-takip](https://github.com/ardagonca/restoran-stok-takip): restaurant stock tracker on Google Kubernetes Engine with autoscaling and CI/CD.
-- [CebimdekiVeri](https://github.com/ardagonca/CebimdekiVeri): personal budget tracking and forecasting. FastAPI, React, Firebase.
-- [E-CommerceSpringReact](https://github.com/ardagonca/E-CommerceSpringReact): e-commerce site with Spring Boot, Spring Security, PostgreSQL and React.
-- [expense-tracker](https://github.com/ardagonca/expense-tracker): JavaFX and PostgreSQL expense tracker with live currency conversion and CSV export.
+| Project | What it does | Stack |
+|---|---|---|
+| [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Log anomaly detection with a DeepLog model and automatic recovery. Runs on AWS. TÜBİTAK 2209-A project. | Kafka, Spark Streaming, HDFS, Python |
+| [smart-greenhouse-infra](https://github.com/ardagonca/smart-greenhouse-infra) | Greenhouse monitoring and disease risk forecasting from sensor data. | MQTT, FastAPI, PyTorch, scikit-learn, React |
+| [restoran-stok-takip](https://github.com/ardagonca/restoran-stok-takip) | Restaurant stock tracker with autoscaling and CI/CD. | Google Kubernetes Engine |
+| [CebimdekiVeri](https://github.com/ardagonca/CebimdekiVeri) | Personal budget tracking and forecasting. | FastAPI, React, Firebase |
+| [E-CommerceSpringReact](https://github.com/ardagonca/E-CommerceSpringReact) | E-commerce site with login and roles. | Spring Boot, Spring Security, PostgreSQL, React |
+| [expense-tracker](https://github.com/ardagonca/expense-tracker) | Desktop expense tracker with live currency conversion and CSV export. | JavaFX, PostgreSQL |
 
 ## Smaller stuff
 
@@ -21,10 +41,6 @@ Computer engineering student at Bartın University. Most of what I build takes d
 | [EmployeeManagement](https://github.com/ardagonca/EmployeeManagement) | Desktop app for staff records with login and charts | JavaFX, SQL |
 | [CargoManagementSystem](https://github.com/ardagonca/CargoManagementSystem) | Panel for a cargo company: branches, staff, positions, orders | PHP, MySQL |
 | [Pomodoro](https://github.com/ardagonca/Pomodoro) | Pomodoro timer | JavaFX |
-
-## Tools I use
-
-Python, Java, TypeScript, React, PHP, C, PostgreSQL, MySQL, Firebase, Kafka, PyTorch, scikit-learn, Docker, Kubernetes, AWS, GCP, Linux, GitHub Actions
 
 ## Latest pushes
 
