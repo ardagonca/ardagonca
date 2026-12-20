@@ -1,4 +1,4 @@
-<img src="assets/space2.svg" alt="Abstract liquid colors in space" width="100%">
+<img src="assets/space3.svg" alt="Abstract liquid colors in space" width="100%">
 
 <table>
   <tr>
@@ -13,12 +13,14 @@
   </tr>
   <tr>
     <td width="62%" valign="top">
-      <p><b>Computer engineering student</b> at Bartın University.</p>
-      <p>Most of what I build takes data in at one end and gives something useful back at the other: streaming pipelines, monitoring for distributed systems, models that read sensor data. Now and then I do some embedded stuff too.</p>
-      <p>DeepLog, my TÜBİTAK 2209-A project, handles <b>10,000 logs a second</b> with nothing lost across 36.6M messages.</p>
+      <p><b>Computer engineering senior</b> at Bartın University, living in Istanbul.</p>
+      <p>I like the part of software where data moves: collecting it, cleaning it up and turning it into something people can actually read. Data engineering, business intelligence and general software development are where I spend most of my time.</p>
+      <p>Outside of class I started the AI community at my university (<b>Bartın Yapay Zeka Topluluğu</b>) with a few friends and served as its president. I also mentor middle school students at <b>Deneyap Türkiye</b>, helping them finish their final projects with Arduino-style boards and sensors.</p>
+      <p>Before that I went through a penetration testing program at <b>Siber Vatan</b> (Nmap, Linux tooling, a bit of assembly) and a data science program at Oyun ve Uygulama Akademisi, where I also earned the <b>Google Data Analytics</b> certificate and took part in a datathon.</p>
+      <p>Always happy to talk about data, small hardware builds or anything in between.</p>
     </td>
     <td width="38%" align="center">
-      <img src="assets/planet2.svg" alt="Ringed planet" width="100%">
+      <img src="assets/planet3.svg" alt="Ringed planet" width="100%">
     </td>
   </tr>
 </table>
