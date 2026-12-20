@@ -74,7 +74,7 @@ Spark, HDFS, pandas, NumPy
 |---|---|---|---|
 | [retinal-vessel-segmentation](https://github.com/ardagonca/retinal-vessel-segmentation) | Retinal vessel segmentation on DRIVE with classical image processing (CLAHE, Otsu, Frangi) | Python | 6 days ago |
 | [ardagonca.github.io](https://github.com/ardagonca/ardagonca.github.io) |  | HTML | 9 days ago |
-| [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Büyük veri tabanlı AIOps: Kafka + HDFS + Spark ile log anomali tespiti (DeepLog) ve otonom iyileştirme. TÜBİTAK 2209-A. | Python | 10 days ago |
+| [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Büyük veri tabanlı AIOps: Kafka + HDFS + Spark ile log anomali tespiti (DeepLog) ve otonom iyileştirme. TÜBİTAK 2209-A. | Python | 11 days ago |
 | [smart-greenhouse-infra](https://github.com/ardagonca/smart-greenhouse-infra) | Greenhouse monitoring and disease-risk forecasting: MQTT sensor ingest, FastAPI, PyTorch and scikit-learn models, React + Electron dashboard. | JavaScript | 16 days ago |
 | [expense-tracker](https://github.com/ardagonca/expense-tracker) | Expense tracker in JavaFX and PostgreSQL with categories, live currency conversion and CSV export. | Java | 2 mo ago |
 <!-- activity:end -->
