@@ -1,6 +1,25 @@
-# Arda Gonca
+<div align="center">
+  <img src="assets/banner.svg" alt="Arda Gonca, data engineering" width="100%">
+  <br><br>
+  <a href="https://linkedin.com/in/ardagonca"><img src="https://img.shields.io/badge/LINKEDIN-121212?style=for-the-badge&logo=linkedin&logoColor=F2631B" alt="LinkedIn"></a>
+  <a href="mailto:ardagonca14@gmail.com"><img src="https://img.shields.io/badge/GMAIL-121212?style=for-the-badge&logo=gmail&logoColor=F2631B" alt="Gmail"></a>
+  <a href="https://ardagonca.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-121212?style=for-the-badge&logo=githubpages&logoColor=F2631B" alt="Portfolio"></a>
+</div>
 
-Computer engineering student at Bartın University. Most of what I build takes data in at one end and gives something useful back at the other: streaming pipelines, monitoring for distributed systems, models that read sensor data. Now and then I do some embedded stuff too.
+<br>
+
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <h3>Arda Gonca</h3>
+      <p>Computer engineering student at Bartın University. Most of what I build takes data in at one end and gives something useful back at the other: streaming pipelines, monitoring for distributed systems, models that read sensor data. Now and then I do some embedded stuff too.</p>
+      <p>DeepLog, my TÜBİTAK 2209-A project, handles 10,000 logs a second with nothing lost across 36.6M messages.</p>
+    </td>
+    <td width="38%" align="center">
+      <img src="assets/pipeline.svg" alt="Kafka, Spark and HDFS pipeline" width="100%">
+    </td>
+  </tr>
+</table>
 
 ## Skills
 
