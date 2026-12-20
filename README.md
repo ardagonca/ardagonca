@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Arda Gonca, data engineering" width="100%">
+  <img src="assets/banner.svg" alt="Abstract neon waves in space" width="100%">
   <br><br>
   <a href="https://linkedin.com/in/ardagonca"><img src="https://img.shields.io/badge/LINKEDIN-121212?style=for-the-badge&logo=linkedin&logoColor=F2631B" alt="LinkedIn"></a>
   <a href="mailto:ardagonca14@gmail.com"><img src="https://img.shields.io/badge/GMAIL-121212?style=for-the-badge&logo=gmail&logoColor=F2631B" alt="Gmail"></a>
@@ -16,7 +16,7 @@
       <p>DeepLog, my TÜBİTAK 2209-A project, handles 10,000 logs a second with nothing lost across 36.6M messages.</p>
     </td>
     <td width="38%" align="center">
-      <img src="assets/pipeline.svg" alt="Kafka, Spark and HDFS pipeline" width="100%">
+      <img src="assets/planet.svg" alt="Ringed planet" width="100%">
     </td>
   </tr>
 </table>
