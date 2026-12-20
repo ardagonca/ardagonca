@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Abstract neon waves in space" width="100%">
+  <img src="assets/space.svg" alt="Abstract neon waves in space" width="100%">
   <br><br>
   <a href="https://linkedin.com/in/ardagonca"><img src="https://img.shields.io/badge/LINKEDIN-121212?style=for-the-badge&logo=linkedin&logoColor=F2631B" alt="LinkedIn"></a>
   <a href="mailto:ardagonca14@gmail.com"><img src="https://img.shields.io/badge/GMAIL-121212?style=for-the-badge&logo=gmail&logoColor=F2631B" alt="Gmail"></a>
