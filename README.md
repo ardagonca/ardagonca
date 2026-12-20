@@ -1,25 +1,29 @@
-<div align="center">
-  <img src="assets/space.svg" alt="Abstract neon waves in space" width="100%">
-  <br><br>
-  <a href="https://linkedin.com/in/ardagonca"><img src="https://img.shields.io/badge/LINKEDIN-121212?style=for-the-badge&logo=linkedin&logoColor=F2631B" alt="LinkedIn"></a>
-  <a href="mailto:ardagonca14@gmail.com"><img src="https://img.shields.io/badge/GMAIL-121212?style=for-the-badge&logo=gmail&logoColor=F2631B" alt="Gmail"></a>
-  <a href="https://ardagonca.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-121212?style=for-the-badge&logo=githubpages&logoColor=F2631B" alt="Portfolio"></a>
-</div>
-
-<br>
+<img src="assets/space2.svg" alt="Abstract liquid colors in space" width="100%">
 
 <table>
   <tr>
+    <td colspan="2" align="center">
+      <a href="https://linkedin.com/in/ardagonca"><img src="https://img.shields.io/badge/LINKEDIN-121212?style=for-the-badge&logo=linkedin&logoColor=F2631B" alt="LinkedIn"></a>
+      <a href="mailto:ardagonca14@gmail.com"><img src="https://img.shields.io/badge/GMAIL-121212?style=for-the-badge&logo=gmail&logoColor=F2631B" alt="Gmail"></a>
+      <a href="https://ardagonca.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-121212?style=for-the-badge&logo=githubpages&logoColor=F2631B" alt="Portfolio"></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h3>Hey there, I'm Arda</h3></td>
+  </tr>
+  <tr>
     <td width="62%" valign="top">
-      <h3>Arda Gonca</h3>
-      <p>Computer engineering student at Bartın University. Most of what I build takes data in at one end and gives something useful back at the other: streaming pipelines, monitoring for distributed systems, models that read sensor data. Now and then I do some embedded stuff too.</p>
-      <p>DeepLog, my TÜBİTAK 2209-A project, handles 10,000 logs a second with nothing lost across 36.6M messages.</p>
+      <p><b>Computer engineering student</b> at Bartın University.</p>
+      <p>Most of what I build takes data in at one end and gives something useful back at the other: streaming pipelines, monitoring for distributed systems, models that read sensor data. Now and then I do some embedded stuff too.</p>
+      <p>DeepLog, my TÜBİTAK 2209-A project, handles <b>10,000 logs a second</b> with nothing lost across 36.6M messages.</p>
     </td>
     <td width="38%" align="center">
-      <img src="assets/planet.svg" alt="Ringed planet" width="100%">
+      <img src="assets/planet2.svg" alt="Ringed planet" width="100%">
     </td>
   </tr>
 </table>
+
+<img src="assets/strip.svg" alt="" width="100%">
 
 ## Skills
 
