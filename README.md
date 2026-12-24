@@ -76,5 +76,5 @@ Spark, HDFS, pandas, NumPy
 | [crewtop](https://github.com/ardagonca/crewtop) |  | Python | yesterday |
 | [retinal-vessel-segmentation](https://github.com/ardagonca/retinal-vessel-segmentation) | Retinal vessel segmentation on DRIVE with classical image processing (CLAHE, Otsu, Frangi) | Python | 10 days ago |
 | [ardagonca.github.io](https://github.com/ardagonca/ardagonca.github.io) |  | HTML | 13 days ago |
-| [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Büyük veri tabanlı AIOps: Kafka + HDFS + Spark ile log anomali tespiti (DeepLog) ve otonom iyileştirme. TÜBİTAK 2209-A. | Python | 14 days ago |
+| [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Büyük veri tabanlı AIOps: Kafka + HDFS + Spark ile log anomali tespiti (DeepLog) ve otonom iyileştirme. TÜBİTAK 2209-A. | Python | 15 days ago |
 <!-- activity:end -->
