@@ -74,7 +74,7 @@ Spark, HDFS, pandas, NumPy
 |---|---|---|---|
 | [smart-greenhouse-infra](https://github.com/ardagonca/smart-greenhouse-infra) | Greenhouse monitoring and disease-risk forecasting: MQTT sensor ingest, FastAPI, PyTorch and scikit-learn models, React + Electron dashboard. | JavaScript | today |
 | [crewtop](https://github.com/ardagonca/crewtop) |  | Python | 3 days ago |
-| [retinal-vessel-segmentation](https://github.com/ardagonca/retinal-vessel-segmentation) | Retinal vessel segmentation on DRIVE with classical image processing (CLAHE, Otsu, Frangi) | Python | 11 days ago |
-| [ardagonca.github.io](https://github.com/ardagonca/ardagonca.github.io) |  | HTML | 14 days ago |
+| [retinal-vessel-segmentation](https://github.com/ardagonca/retinal-vessel-segmentation) | Retinal vessel segmentation on DRIVE with classical image processing (CLAHE, Otsu, Frangi) | Python | 12 days ago |
+| [ardagonca.github.io](https://github.com/ardagonca/ardagonca.github.io) |  | HTML | 15 days ago |
 | [deeplog-aiops](https://github.com/ardagonca/deeplog-aiops) | Büyük veri tabanlı AIOps: Kafka + HDFS + Spark ile log anomali tespiti (DeepLog) ve otonom iyileştirme. TÜBİTAK 2209-A. | Python | 16 days ago |
 <!-- activity:end -->
