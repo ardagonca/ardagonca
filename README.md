@@ -73,7 +73,7 @@ Spark, HDFS, pandas, NumPy
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
 | [smart-greenhouse-infra](https://github.com/ardagonca/smart-greenhouse-infra) | Greenhouse monitoring and disease-risk forecasting: MQTT sensor ingest, FastAPI, PyTorch and scikit-learn models, React + Electron dashboard. | JavaScript | 3 days ago |
-| [hiposantr](https://github.com/ardagonca/hiposantr) | Local Rust desktop app that shows Türkiye's earthquake catalog in 3D at true depth | Rust | 4 days ago |
+| [hiposantr](https://github.com/ardagonca/hiposantr) | Local Rust desktop app that shows Türkiye's earthquake catalog in 3D at true depth | Rust | 5 days ago |
 | [crewtop](https://github.com/ardagonca/crewtop) |  | Python | 9 days ago |
 | [retinal-vessel-segmentation](https://github.com/ardagonca/retinal-vessel-segmentation) | Retinal vessel segmentation on DRIVE with classical image processing (CLAHE, Otsu, Frangi) | Python | 17 days ago |
 | [ardagonca.github.io](https://github.com/ardagonca/ardagonca.github.io) |  | HTML | 20 days ago |
